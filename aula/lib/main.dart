@@ -1,56 +1,39 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  tiposDeDados();
-  estruturaDeControle();
-  helloWorld('Luiz');
-  ehPar(24);
-  listEMaps();
   runApp(const MyApp());
-}
 
-void tiposDeDados() {
-  int age = 25;
-  double height = 1.80;
-  String name = "Luiz";
-  bool Active = true;
+  String name = "Luiz Gustavo Bail";
+  int age = 19;
+  double height = 1.70;
+  bool estudaFlutter = true;
 
-  print('--- Tipos de Dados ---');
-  print('Age: $age');
-  print('Height: $height');
-  print('Name: $name');
-  print('Active: $Active');
-}
-
-void estruturaDeControle() {
-  int age = 17;
-
-  print('---Estruturas de controle---');
-  if (age >= 18) {
-    print('Maior de Idade');
-  } else {
-    print('Menor de idade');
+  {
+    int age = 19;
+    if (age >= 18) {
+      print("Aluno é maior de idade.");
+    } else {
+      print("Aluno é menor de idade.");
+    }
   }
+
+  String apresentacao = showStudent(name, age, estudaFlutter);
+  print(apresentacao);
+
+  List<String> linguages = ['C', "Java", "JavaScript"];
+  Map<String, int> materials = {
+    'Programação Orientada a Objetos POO': 50,
+    'Desenvolvimento Web': 50,
+    'Redes de Computadores': 50,
+  };
+
+  print('Altura: $height metros');
+  print('linguagens que gosto: $linguages');
+  print('Horas estudadas por matéria: $materials');
 }
 
-String helloWorld(String nome) {
-  return ('Ola, $nome');
-}
-
-bool ehPar(int num) {
-  return (num % 2 == 0);
-}
-
-void listEMaps() {
-  print('Listas e Mapas');
-  List<int> number = [1, 2, 3];
-  number.forEach((number) => print('Numero é: $number'));
-
-  Map<String, String> capital = {'Brasil': 'Brasilia', 'França': 'Paris'};
-
-  capital.forEach((country, city) {
-    print('A capital de $country é $city');
-  });
+String showStudent(String name, int age, bool estudaFlutter) {
+  return "Olá, meu name é $name, tenho $age anos e estou aprendendo Flutter: $estudaFlutter";
 }
 
 class MyApp extends StatelessWidget {
