@@ -1,39 +1,9 @@
+import 'package:aula/home_page.dart';
 import 'package:flutter/material.dart';
 
 void main() {
   runApp(const MyApp());
 
-  String name = "Luiz Gustavo Bail";
-  int age = 19;
-  double height = 1.70;
-  bool estudaFlutter = true;
-
-  {
-    int age = 19;
-    if (age >= 18) {
-      print("Aluno é maior de idade.");
-    } else {
-      print("Aluno é menor de idade.");
-    }
-  }
-
-  String apresentacao = showStudent(name, age, estudaFlutter);
-  print(apresentacao);
-
-  List<String> linguages = ['C', "Java", "JavaScript"];
-  Map<String, int> materials = {
-    'Programação Orientada a Objetos POO': 50,
-    'Desenvolvimento Web': 50,
-    'Redes de Computadores': 50,
-  };
-
-  print('Altura: $height metros');
-  print('linguagens que gosto: $linguages');
-  print('Horas estudadas por matéria: $materials');
-}
-
-String showStudent(String name, int age, bool estudaFlutter) {
-  return "Olá, meu name é $name, tenho $age anos e estou aprendendo Flutter: $estudaFlutter";
 }
 
 class MyApp extends StatelessWidget {
@@ -43,27 +13,10 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
-      theme: ThemeData(
-        // This is the theme of your application.
-        //
-        // TRY THIS: Try running your application with "flutter run". You'll see
-        // the application has a purple toolbar. Then, without quitting the app,
-        // try changing the seedColor in the colorScheme below to Colors.green
-        // and then invoke "hot reload" (save your changes or press the "hot
-        // reload" button in a Flutter-supported IDE, or press "r" if you used
-        // the command line to start the app).
-        //
-        // Notice that the counter didn't reset back to zero; the application
-        // state is not lost during the reload. To reset the state, use hot
-        // restart instead.
-        //
-        // This works for code too, not just values: Most code changes can be
-        // tested with just a hot reload.
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
-    );
+      title: 'Meu primeiro APP',
+      home: const HomePage(),
+
+    ); 
   }
 }
 
