@@ -10,7 +10,7 @@ class AppTitle extends StatelessWidget {
     return Text(
       title,
       style: const TextStyle(
-        fontSize: 28,
+        fontSize: 30,
         fontWeight: FontWeight.bold,
       ),
     );

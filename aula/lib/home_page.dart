@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'widgets/app_title.dart';
 import 'widgets/custom_button.dart';
+import 'app_routes.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -19,7 +20,7 @@ class HomePage extends StatelessWidget {
             CustomButton(
               text: 'Clique aqui',
               onPressed: () {
-                print('Botão pressionado!');
+                Navigator.pushNamed(context, AppRoutes.detalhes);
               },
             ),
           ],
